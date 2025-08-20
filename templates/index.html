@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Glady Tours ✈</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>Glady Tours And Travels ✈</h1>
+    <nav>
+      <a href="#destinations">Destinations</a>
+      <a href="#book">Book Now</a>
+      <a href="tel:9008576127">📞 9008576127</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Discover Karnataka with Glady Tours</h2>
+    <p>Your gateway to the most amazing tourist places in Karnataka.</p>
+  </section>
+
+  <!-- Booking -->
+  <section id="book" class="form-section">
+    <h2>Book Your Trip</h2>
+    <form method="POST" action="/">
+
+      <label>Name:</label><br>
+      <input type="text" name="name" placeholder="Your Name" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email" placeholder="Your Email" required><br><br>
+
+      <label>Phone:</label><br>
+      <input type="text" name="phone" placeholder="Your Phone" required><br><br>
+
+      <label>Destination:</label><br>
+      <input type="text" name="destination" placeholder="Destination" required><br><br>
+
+      <label>Start Date:</label><br>
+      <input type="date" name="start_date" required><br><br>
+
+      <label>End Date:</label><br>
+      <input type="date" name="end_date" required><br><br>
+
+      <label>No. of Travelers:</label><br>
+      <input type="number" name="travelers" min="1" required><br><br>
+
+      <label>Message:</label><br>
+      <textarea name="message" placeholder="Additional Message"></textarea><br><br>
+
+      <button type="submit">Book Now</button>
+    </form>
+
+    <!-- Flash messages -->
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    <div class="flash">
+      {% for msg in messages %}
+      <p>{{ msg }}</p>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📞 Contact: 9008576127 | ✉ gladytours3@gmail.com</p>
+    <p>© 2025 Glady Tours. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>

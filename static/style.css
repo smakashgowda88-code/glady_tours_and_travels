@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+.navbar { background: #FFD700; padding: 1rem; display: flex; justify-content: space-between; align-items: center; }
+.hero { background: url('https://source.unsplash.com/1600x900/?travel') no-repeat center/cover; color: rgb(20, 19, 19); padding: 100px; text-align: center; }
+.form-section { background: #fff; padding: 20px; margin: 20px auto; max-width: 500px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+input, textarea, button { display: block; width: 100%; margin: 10px 0; padding: 10px; }
+button { background: #FFD700; border: none; font-weight: bold; cursor: pointer; }
+button:hover { background: #e6c200; }
+.flash { background: #e0ffe0; padding: 10px; margin: 10px 0; border: 1px solid #70db70; }
+footer { background: #333; color: white; padding: 10px; text-align: center; margin-top: 20px; }

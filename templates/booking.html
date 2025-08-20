@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Bookings - Glady Tours</title>
+</head>
+<body>
+  <h1>Saved Bookings</h1>
+  <ul>
+    {% for booking in bookings %}
+      <li>{{ booking.name }} — {{ booking.destination }} ({{ booking.email }}) on {{ booking.date }}</li>
+    {% endfor %}
+  </ul>
+  <a href="/">← Back to Home</a>
+</body>
+</html>
